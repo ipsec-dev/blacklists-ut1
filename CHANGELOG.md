@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-15
+
+[Full diff](changes/2026-11-15-0453.diff)
+
+| Category | Total | Added | Removed |
+|---|---:|---:|---:|
+| cryptojacking | 11489 | +0 | -1 |
+| malware | 240879 | +10233 | -17287 |
+| marketingware | 78 | +1 | -0 |
+| phishing | 241163 | +10089 | -16811 |
+| publicite | 4344 | +1 | -0 |
+| residential-proxies | 139 | +1 | -0 |
+| shortener | 4565 | +2 | -0 |
+
 ## 2026-11-01
 
 [Full diff](changes/2026-11-01-0429.diff)
