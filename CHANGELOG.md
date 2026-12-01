@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-01
+
+[Full diff](changes/2026-12-01-1422.diff)
+
+| Category | Total | Added | Removed |
+|---|---:|---:|---:|
+| adult | 4599292 | +14 | -1 |
+| educational_games | 9 | +1 | -0 |
+| malware | 250928 | +22733 | -12684 |
+| phishing | 249894 | +21491 | -12760 |
+| webhosting | 46 | +1 | -0 |
+
 ## 2026-11-15
 
 [Full diff](changes/2026-11-15-0453.diff)
