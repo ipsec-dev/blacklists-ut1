@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-15
+
+[Full diff](changes/2026-12-15-1823.diff)
+
+| Category | Total | Added | Removed |
+|---|---:|---:|---:|
+| adult | 4599291 | +1 | -2 |
+| child | 77 | +2 | -0 |
+| games | 33741 | +1 | -1 |
+| malware | 250404 | +21500 | -22024 |
+| phishing | 252686 | +21416 | -18624 |
+| redirector | 132322 | +0 | -1 |
+| shortener | 4566 | +1 | -0 |
+| strict_redirector | 132322 | +0 | -1 |
+| strong_redirector | 132322 | +0 | -1 |
+| vpn | 6040 | +1 | -0 |
+| webhosting | 47 | +1 | -0 |
+
 ## 2026-12-01
 
 [Full diff](changes/2026-12-01-1422.diff)
